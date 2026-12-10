@@ -480,7 +480,7 @@ on post-fs-data
     mkdir /data/cache/backup_stage 0700 system system
     mkdir /data/cache/backup 0700 system system
 
-    init_user0
+    # init_user0: (hybris) no vold in Sailfish OS; "vdc --wait" blocked init before "on boot"
 
     # Reload policy from /data/security if present.
     setprop selinux.reload_policy 1
